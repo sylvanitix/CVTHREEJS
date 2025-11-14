@@ -1,0 +1,21 @@
+{
+  "name": "google-maps-scraper-switzerland",
+  "version": "1.0.0",
+  "description": "Scraper Google Maps pour entreprises en Suisse allemande",
+  "type": "module",
+  "main": "scripts/scraper.js",
+  "scripts": {
+    "scrape": "node scripts/scraper.js",
+    "scrape:all": "node scripts/scrape-all-cantons.js",
+    "scrape:quick": "node scripts/run-quick.js",
+    "test": "node scripts/test-scraper.js",
+    "example": "node scripts/example-custom.js"
+  },
+  "keywords": ["google-maps", "scraper", "switzerland", "playwright"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "csv-writer": "^1.6.0"
+  }
+}

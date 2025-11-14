@@ -6,7 +6,9 @@ yarn.lock
 # Data files
 data/
 *.csv
-*.json
+data/*.json
+!package.json
+!package-lock.json
 
 # Logs
 *.log
